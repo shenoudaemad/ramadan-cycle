@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>رمضان في القاهرة: الصيام كام ساعة؟</title>
+<meta name="description" content="طول الصيام في القاهرة أول يوم رمضان، سنة بسنة من ٢٠٢٦ لـ٢٠٦٠، محسوب من حركة الشمس — ورمضان بيلف على فصول السنة كل ٣٣ سنة.">
+<style>
+  :root{
+    --ink:#12131a; --ink2:#4a4f5e; --line:#e2e2ea; --bg:#faf9f7; --card:#fff;
+    --indigo:#2b2d6e; --indigo2:#1b1c47; --gold:#b8860b; --rose:#a23b52;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);line-height:1.65;
+    font-family:"Segoe UI","Noto Naskh Arabic","Geeza Pro",Tahoma,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  html[data-lang="en"] body{font-family:"Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif}
+  .wrap{max-width:880px;margin:0 auto;padding:0 20px 60px}
+  header{display:flex;align-items:center;justify-content:space-between;padding:18px 0 6px;gap:12px}
+  .brand{font-weight:700;font-size:15px;color:var(--indigo)}
+  .brand .moon{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--gold);margin-inline-end:7px;vertical-align:middle}
+  button.lang{background:#fff;border:1px solid var(--line);color:var(--ink2);border-radius:999px;padding:6px 14px;font-size:13px;cursor:pointer;font-family:inherit}
+  button.lang:hover{border-color:var(--indigo);color:var(--indigo)}
+  .hero{padding:22px 0 4px}
+  .kicker{margin:0 0 6px;font-size:14px;color:var(--ink2)}
+  .big{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;line-height:1}
+  .big .num{font-size:78px;font-weight:800;color:var(--indigo2);letter-spacing:-1px;font-variant-numeric:tabular-nums}
+  .big .unit{font-size:21px;color:var(--ink2);font-weight:600}
+  .lede{margin:14px 0 0;font-size:19px;max-width:660px}
+  .lede b{color:var(--indigo2)}
+  .note{margin:8px 0 0;font-size:13.5px;color:var(--ink2)}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0 0}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+  .card .lab{font-size:12.5px;color:var(--ink2);margin:0}
+  .card .val{font-size:24px;font-weight:700;margin:4px 0 0;font-variant-numeric:tabular-nums}
+  .card .sub{font-size:12.5px;color:var(--ink2);margin:2px 0 0}
+  .card.min .val{color:var(--indigo)}
+  .card.max .val{color:var(--rose)}
+  .claim{margin:22px 0 0;background:#f3f1fb;border:1px solid #d9d5f0;border-radius:14px;padding:16px 18px;font-size:15.5px}
+  .claim b{color:var(--indigo2)}
+  section.chart{margin:28px 0 0}
+  h2{font-size:16px;margin:0 0 4px;font-weight:700}
+  .sub2{font-size:13px;color:var(--ink2);margin:0 0 10px}
+  svg{width:100%;height:auto;display:block;background:#fff;border:1px solid var(--line);border-radius:14px;direction:ltr}
+  table{width:100%;border-collapse:collapse;margin:10px 0 0;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:14.5px}
+  th,td{padding:9px 12px;text-align:start;border-bottom:1px solid #eef0f4;font-variant-numeric:tabular-nums}
+  th{background:#f5f6fa;font-weight:600;font-size:13px;color:var(--ink2)}
+  tr:last-child td{border-bottom:none}
+  td.h{font-weight:700;color:var(--indigo2)}
+  .limits{margin:30px 0 0;border-top:1px solid var(--line);padding-top:16px;font-size:13.5px;color:var(--ink2)}
+  .limits h2{font-size:14px;color:var(--ink)}
+  .limits ul{margin:6px 0 0;padding-inline-start:20px}
+  .limits li{margin:5px 0}
+  .src{margin:16px 0 0;font-size:12.5px;color:var(--ink2)}
+  .src a{color:var(--indigo)}
+  html[data-lang="ar"] .en{display:none}
+  html[data-lang="en"] .ar{display:none}
+  html[data-lang="en"] .en{display:revert}
+  @media (max-width:640px){.big .num{font-size:58px}.cards{grid-template-columns:1fr}.lede{font-size:17px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <span class="brand"><span class="moon"></span><span class="ar">رمضان في القاهرة</span><span class="en">Ramadan in Cairo</span></span>
+    <button class="lang" id="langbtn" type="button">English</button>
+  </header>
+
+  <section class="hero">
+    <p class="kicker ar">طول الصيام في القاهرة، أول يوم من رمضان <span id="hyear-ar">&mdash;</span></p>
+    <p class="kicker en">Fasting length in Cairo, first day of Ramadan <span id="hyear-en">&mdash;</span></p>
+    <div class="big"><span class="num" id="hours">&mdash;</span><span class="unit ar">ساعة و<span id="mins">&mdash;</span> دقيقة</span><span class="unit en">hours <span id="mins-en">&mdash;</span> min</span></div>
+    <p class="lede ar">من الفجر (زاوية ١٩.٥°) للمغرب. أول يوم رمضان <b id="nextdate-ar">&mdash;</b> — التاريخ حسابي، والإعلان المصري ممكن يفرق يوم.</p>
+    <p class="lede en">From dawn (19.5° angle) to sunset. First day of Ramadan <b id="nextdate-en">&mdash;</b> — the date is arithmetic; Egypt's announcement can differ by a day.</p>
+    <p class="note ar">كل الأوقات بتوقيت القاهرة القياسي (UTC+2)، من غير التوقيت الصيفي.</p>
+    <p class="note en">All times are Cairo standard time (UTC+2), without daylight saving.</p>
+  </section>
+
+  <div class="cards">
+    <div class="card min">
+      <p class="lab ar">أقصر صيام في الدورة</p><p class="lab en">Shortest fast in the cycle</p>
+      <p class="val" id="minval">&mdash;</p>
+      <p class="sub ar" id="minsub-ar">&mdash;</p><p class="sub en" id="minsub-en">&mdash;</p>
+    </div>
+    <div class="card max">
+      <p class="lab ar">أطول صيام في الدورة</p><p class="lab en">Longest fast in the cycle</p>
+      <p class="val" id="maxval">&mdash;</p>
+      <p class="sub ar" id="maxsub-ar">&mdash;</p><p class="sub en" id="maxsub-en">&mdash;</p>
+    </div>
+    <div class="card">
+      <p class="lab ar">الفرق بينهم</p><p class="lab en">Difference</p>
+      <p class="val" id="diffval">&mdash;</p>
+      <p class="sub ar">في نفس المدينة</p><p class="sub en">in the same city</p>
+    </div>
+  </div>
+
+  <p class="claim ar">رمضان بيلف على السنة كل <b>٣٣ سنة</b>، لأن السنة الهجرية أقصر من الشمسية بـ١١ يوم. في القاهرة ده معناه إن الصيام بيتنقل بين <b id="range-ar">&mdash;</b> على مدار الدورة — نفس المدينة، نفس الفريضة، وفرق ساعات في الصيام.</p>
+  <p class="claim en">Ramadan drifts through the solar year on a <b>33-year cycle</b>, because the Hijri year is 11 days shorter. In Cairo that moves the fast between <b id="range-en">&mdash;</b> across the cycle — same city, same obligation, hours of difference.</p>
+
+  <section class="chart">
+    <h2 class="ar">ساعات الصيام في القاهرة، ٢٠٢٦ → ٢٠٦٠</h2>
+    <h2 class="en">Fasting hours in Cairo, 2026 → 2060</h2>
+    <p class="sub2 ar">كل نقطة أول يوم رمضان في سنة هجرية. الأرقام محسوبة من حركة الشمس، مش منقولة.</p>
+    <p class="sub2 en">Each point is the first day of Ramadan in one Hijri year. Computed from solar position, not copied.</p>
+    <svg id="chart" viewBox="0 0 800 330" role="img" aria-label="Fasting hours in Cairo by year"></svg>
+  </section>
+
+  <section>
+    <h2 class="ar">السنين الجاية</h2><h2 class="en">The coming years</h2>
+    <table>
+      <thead>
+        <tr>
+          <th class="ar">السنة الهجرية</th><th class="en">Hijri year</th>
+          <th class="ar">أول يوم (حسابي)</th><th class="en">First day (arithmetic)</th>
+          <th class="ar">الفجر</th><th class="en">Dawn</th>
+          <th class="ar">المغرب</th><th class="en">Sunset</th>
+          <th class="ar">الصيام</th><th class="en">Fast</th>
+        </tr>
+      </thead>
+      <tbody id="tbody"></tbody>
+    </table>
+  </section>
+
+  <section class="limits">
+    <h2 class="ar">حدود الحساب</h2><h2 class="en">What this does not cover</h2>
+    <ul class="ar">
+      <li>التاريخ من التقويم الهجري الحسابي (الخوارزمية الحسابية). بداية رمضان رسمياً في مصر بتتعلن بالرؤية، وممكن تفرق يوم قبل أو بعد.</li>
+      <li>الفجر بزاوية ١٩.٥° (اصطلاح هيئة المساحة المصرية). لو استخدمت ١٨° الفجر يتأخر شوية والصيام يقصر ٦–٩ دقايق.</li>
+      <li>المغرب عند غروب الشمس (‎-0.833°) عند سطح البحر. الارتفاع عن سطح البحر والانكسار الجوي ممكن يغير دقيقة أو دقيقتين.</li>
+      <li>الأوقات بتوقيت القاهرة القياسي (UTC+2). لو فيه توقيت صيفي وقت رمضان، الساعة المحلية تبقى +٣ لكن طول الصيام ما بيتغيرش.</li>
+      <li>ده حساب لمدينة القاهرة بس. الإسكندرية وأسوان يختلفوا دقايق (خط العرض).</li>
+    </ul>
+    <ul class="en">
+      <li>The date comes from the arithmetic (tabular) Hijri calendar. Egypt announces the start by sighting, so it can fall a day earlier or later.</li>
+      <li>Dawn uses the 19.5° angle (the Egyptian General Authority of Survey convention). With 18° dawn comes later and the fast is 6–9 minutes shorter.</li>
+      <li>Sunset is the standard −0.833° event at sea level. Altitude and refraction can move it a minute or two.</li>
+      <li>Times are Cairo standard time (UTC+2). If daylight saving applies during Ramadan, the wall clock is +3 but the length of the fast does not change.</li>
+      <li>Cairo only. Alexandria and Aswan differ by a few minutes with latitude.</li>
+    </ul>
+    <p class="src ar">التحقق: قارنت حساب الشروق والغروب والفجر بالقاهرة يوم ٩ فبراير ٢٠٢٧ مع <a href="https://www.timeanddate.com/sun/egypt/cairo?month=2&amp;year=2027">بيانات timeanddate</a> — الشروق ٦:٤٠، الغروب ٥:٣٨ م، الفجر (١٨°) ٥:١٩ ص، والكود طلع نفس الدقايق.</p>
+    <p class="src en">Validation: the sunrise, sunset and dawn computed for Cairo on 9 February 2027 were compared with <a href="https://www.timeanddate.com/sun/egypt/cairo?month=2&amp;year=2027">timeanddate data</a> — sunrise 6:40, sunset 17:38, dawn (18°) 5:19 — the code matched to the minute.</p>
+  </section>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
