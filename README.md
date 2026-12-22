@@ -14,6 +14,19 @@
 
 عربي وإنجليزي بزرار واحد. مفيش API ولا مفتاح ولا شبكة: كل حاجة متحسبة في `model.py` ومتولّدة في `data.js`.
 
+## الصور
+
+![ramadan-cycle live page, Arabic](assets/ramadan-cycle-live-ar.png)
+*الصفحة الحية: صيام أول يوم رمضان ١٤٤٨.*
+
+![ramadan-cycle coming years, English](assets/ramadan-cycle-coming-years-en.png)
+*الأداة شغالة بالإنجليزي: جدول السنين العشرة الجاية بالفجر والمغرب وطول الصيام.*
+
+![ramadan-cycle chart](assets/ramadan-cycle-chart.png)
+*رسم بياني من نفس أرقام `data.js`: طول الصيام ٢٠٢٦ → ٢٠٦٠، وأقصر وأطول يوم في الدورة.*
+
+*Screenshots of the live page and the coming-years table, plus a chart drawn from the same `data.js` numbers.*
+
 ## إزاي الأرقام بتتحسب
 
 1. **التاريخ:** التقويم الهجري الحسابي (الخوارزمية الحسابية) — أول رمضان لكل سنة هجرية من ١٤٤٧ لـ١٤٨٢.
